@@ -1,0 +1,6 @@
+mlruns/
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw/

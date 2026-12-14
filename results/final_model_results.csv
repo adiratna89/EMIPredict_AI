@@ -1,0 +1,3 @@
+Task,Best Model,Key Metric,Test Score,Business Meaning
+Loan Eligibility Classification,XGBoost Classifier,Accuracy,0.9815697803690985,Correctly identifies customer eligibility category
+Maximum Monthly EMI Prediction,XGBoost Regressor,MAE,282.1771038073514,Average EMI prediction error in rupees
